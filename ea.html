@@ -1,0 +1,630 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEHH1007 信息技術筆記</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft JhengHei", "微軟正黑體", sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #2c3e50;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.2rem;
+        }
+        
+        h2 {
+            color: #3498db;
+            margin: 25px 0 15px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        h3 {
+            color: #2c3e50;
+            margin: 20px 0 10px;
+        }
+        
+        .exam-instructions {
+            background-color: #e8f4fc;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #3498db;
+        }
+        
+        .chapter {
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+        }
+        
+        .concept-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        
+        .concept-table th, .concept-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        .concept-table th {
+            background-color: #3498db;
+            color: white;
+        }
+        
+        .concept-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        
+        .key-term {
+            font-weight: bold;
+            color: #e74c3c;
+        }
+        
+        .section {
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .definition {
+            margin: 10px 0;
+            padding: 10px;
+            background-color: #f8f9fa;
+            border-left: 3px solid #3498db;
+        }
+        
+        .highlight {
+            background-color: #fffacd;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+        
+        .toc {
+            background-color: #f0f8ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        
+        .toc ul {
+            list-style-type: none;
+            padding-left: 20px;
+        }
+        
+        .toc li {
+            margin: 8px 0;
+        }
+        
+        .toc a {
+            text-decoration: none;
+            color: #2c3e50;
+        }
+        
+        .toc a:hover {
+            color: #3498db;
+            text-decoration: underline;
+        }
+        
+        .practice-section {
+            background-color: #e8f6f3;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        
+        .question {
+            margin: 15px 0;
+            padding: 15px;
+            background-color: white;
+            border-radius: 5px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .concept-table {
+                font-size: 0.9rem;
+            }
+            
+            .concept-table th, .concept-table td {
+                padding: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SEHH1007 信息技術筆記</h1>
+            <p>Chapter 1, 7 & 11 - 考試重點整理</p>
+        </header>
+        
+        <div class="exam-instructions">
+            <h3>考試須知</h3>
+            <ul>
+                <li><strong>Section A</strong> - 使用原子筆在提供的空間寫答案</li>
+                <li><strong>Section B</strong> - 使用原子筆圈出適當的概念</li>
+                <li><strong>Section C</strong> - 使用鉛筆在多選題答題紙上填寫答案</li>
+            </ul>
+        </div>
+        
+        <div class="toc">
+            <h3>目錄</h3>
+            <ul>
+                <li><a href="#chapter1">Chapter 1 - 商業信息系統</a></li>
+                <li><a href="#chapter7">Chapter 7 - 互聯世界</a></li>
+                <li><a href="#chapter11">Chapter 11 - 企業系統</a></li>
+                <li><a href="#practice">練習題</a></li>
+            </ul>
+        </div>
+        
+        <div id="chapter1" class="chapter">
+            <h2>Chapter 1: 商業信息系統</h2>
+            
+            <div class="section">
+                <h3>1. 信息系統核心組件</h3>
+                
+                <div class="definition">
+                    <p><span class="key-term">數據 (Data)</span> - 信息系統的輸入組件。數據來源包括內部（例如銷售和人事記錄）和外部（例如客戶、競爭對手、供應商）。數據具有時間導向：過去數據（例如績效報告）、當前數據（例如操作報告）、未來數據（例如預測預算或現金流報告）。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">數據庫 (Database)</span> - 一系列集成文件中組織的相關數據集合。數據庫管理系統 (DBMS) 用於創建、組織和管理數據庫。減少手動收集、處理和解釋數據所需的人員時間。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">處理 (Process)</span> - 通過計算、分組和排序生成最有用的決策信息類型。包括交易處理報告和決策分析模型。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">信息 (Information)</span> - 由處理組件分析的事實，是信息系統的輸出。有用性品質：及時性、與其他數據和信息的整合、相關性、一致性和準確性。</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3>2. 人力與知識基礎</h3>
+                
+                <div class="definition">
+                    <p><span class="key-term">計算機素養 (Computer Literacy)</span> - 具備硬件和軟件、互聯網以及協作工具和技術的基本知識。具備使用生產力軟件（例如文字處理器、電子表格等）的技能。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">信息素養 (Information Literacy)</span> - 理解信息在生成和使用商業智能中的作用。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">商業智能 (Business Intelligence)</span> - 提供業務運營和環境的歷史、當前和預測視圖。在市場中為組織提供競爭優勢。</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3>3. 功能與管理系統</h3>
+                
+                <table class="concept-table">
+                    <tr>
+                        <th>系統類型</th>
+                        <th>描述</th>
+                    </tr>
+                    <tr>
+                        <td>交易處理系統 (TPS)</td>
+                        <td>專注於數據收集和處理。用於降低成本。應用於結構化任務（例如記錄保存、簡單的文書操作和庫存控制）。自動化時需要最少的人力參與。</td>
+                    </tr>
+                    <tr>
+                        <td>管理信息系統 (MIS)</td>
+                        <td>硬件和軟件技術、數據、流程和人力元素的組織整合。旨在為決策制定產生及時、整合、相關、準確和有用的信息。</td>
+                    </tr>
+                    <tr>
+                        <td>人事信息系統 (PIS/HRIS)</td>
+                        <td>旨在提供幫助人事決策者有效執行任務的信息。</td>
+                    </tr>
+                    <tr>
+                        <td>物流信息系統 (LIS)</td>
+                        <td>旨在在保持安全可靠交付的同時降低運輸材料的成本。</td>
+                    </tr>
+                    <tr>
+                        <td>製造信息系統 (MFIS)</td>
+                        <td>用於管理製造資源。降低製造成本，提高產品質量，改進庫存決策。</td>
+                    </tr>
+                    <tr>
+                        <td>財務信息系統 (FIS)</td>
+                        <td>用於及時向財務主管提供信息。</td>
+                    </tr>
+                    <tr>
+                        <td>營銷信息系統 (MKIS)</td>
+                        <td>用於改進營銷決策。提供有關營銷組合（價格、促銷、地點和產品）的及時、準確和整合的信息。</td>
+                    </tr>
+                </table>
+            </div>
+            
+            <div class="section">
+                <h3>4. 專業與管理角色</h3>
+                
+                <table class="concept-table">
+                    <tr>
+                        <th>角色</th>
+                        <th>職責</th>
+                    </tr>
+                    <tr>
+                        <td>首席技術官/首席信息官 (CTO/CIO)</td>
+                        <td>監督長期規劃並監控可能影響公司成功的新發展。</td>
+                    </tr>
+                    <tr>
+                        <td>首席隱私官 (CPO)</td>
+                        <td>負責管理隱私法律和政策的風險和業務影響。</td>
+                    </tr>
+                    <tr>
+                        <td>系統分析師</td>
+                        <td>負責信息系統的設計和實施。應對業務系統和業務組織內的功能領域有透徹的理解。</td>
+                    </tr>
+                    <tr>
+                        <td>網絡管理員</td>
+                        <td>監督公司的內部和外部網絡系統。提供網絡和網絡安全。</td>
+                    </tr>
+                    <tr>
+                        <td>數據庫管理員 (DBA)</td>
+                        <td>負責數據庫設計和實施。需要了解和理解數據倉庫和數據挖掘工具。</td>
+                    </tr>
+                </table>
+            </div>
+            
+            <div class="section">
+                <h3>5. 未來展望</h3>
+                
+                <div class="definition">
+                    <p><span class="key-term">預測</span> - 硬件和軟件成本將下降；人工智能及相關技術將改進和擴展；用戶的計算機素養將提高；網絡技術將改進；個人計算機將在功率和質量上改進。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">持續趨勢</span> - 泛在計算和物聯網 (IoT)；3D 和 4D 打印；普及分析、情境感知計算；智能機器和設備；雲計算；軟件定義的應用和基礎設施；安全。</p>
+                </div>
+            </div>
+        </div>
+        
+        <div id="chapter7" class="chapter">
+            <h2>Chapter 7: 互聯世界</h2>
+            
+            <div class="section">
+                <h3>1. 互聯網基礎設施與核心技術</h3>
+                
+                <div class="definition">
+                    <p><span class="key-term">互聯網骨幹 (Internet Backbone)</span> - 與光纖電纜連接的基礎網絡，可以支持高帶寬。由許多互連的政府、學術、商業和其他高容量數據路由器組成。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">IP地址 (IP Address)</span> - 每台計算機或網絡都有一個IP地址。由互聯網名稱與數字地址分配機構 (ICANN) 分配。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">Web服務器 (Web Server)</span> - 任何存儲超媒體文檔並使其可供互聯網上其他計算機使用的計算機。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">客戶端 (Clients)</span> - 在互聯網上請求超媒體文檔的計算機。例如家庭計算機、組織LAN中的節點。</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3>2. 萬維網與超媒體</h3>
+                
+                <div class="definition">
+                    <p><span class="key-term">萬維網 (WWW)</span> - 使用超媒體組織信息 - 文檔包括對音頻、文本、圖像、視頻和其他文檔的嵌入式引用；以及超文本 - 超媒體文檔中的嵌入式引用。</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3>3. 導航工具與互聯網服務</h3>
+                
+                <table class="concept-table">
+                    <tr>
+                        <th>服務/工具</th>
+                        <th>描述</th>
+                    </tr>
+                    <tr>
+                        <td>搜索引擎 (Search Engine)</td>
+                        <td>信息系統，使用戶能夠通過使用搜索詞搜索信息來從Web檢索數據。三步過程：爬行、索引、搜索。</td>
+                    </tr>
+                    <tr>
+                        <td>自動目錄 (Automated Directory)</td>
+                        <td>當網頁更改時自動更新其索引和數據庫。</td>
+                    </tr>
+                    <tr>
+                        <td>人工目錄 (Human-Powered Directory)</td>
+                        <td>依靠用戶提交網頁更改以保持目錄內容更新。</td>
+                    </tr>
+                    <tr>
+                        <td>即時通訊 (Instant Messaging)</td>
+                        <td>通過互聯網上的私人"聊天室"與他人通信的服務。許多IM應用程序：例如Windows Messenger、Yahoo! Messenger和Google Chat。一些具有音頻或視頻對話功能。</td>
+                    </tr>
+                    <tr>
+                        <td>互聯網電話 (Internet Telephony)</td>
+                        <td>使用互聯網交換口語對話。語音 over IP (VoIP) 是使用的協議。需要高速互聯網連接和麥克風或耳機。國際和其他長途電話便宜得多。被許多企業用於以低得多的成本提供熱線、幫助台和其他服務。</td>
+                    </tr>
+                </table>
+            </div>
+            
+            <div class="section">
+                <h3>4. 內部網/外部網/安全</h3>
+                
+                <div class="definition">
+                    <p><span class="key-term">DMZ (非軍事區)</span> - 與組織的LAN分開的網絡區域，外部網服務器放置在那裡。</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3>5. Web 2.0 / 3.0 協作工具</h3>
+                
+                <table class="concept-table">
+                    <tr>
+                        <th>工具</th>
+                        <th>描述</th>
+                    </tr>
+                    <tr>
+                        <td>微博 (Microblogs)</td>
+                        <td>使用戶能夠創建較小版本的博客文章。</td>
+                    </tr>
+                    <tr>
+                        <td>維基 (Wikis)</td>
+                        <td>允許用戶添加、刪除和修改內容的網站。獨特之處在於信息用戶也可以是信息提供者。最著名的例子：在線百科全書Wikipedia.org。缺點：內容準確性受到允許任何人修改內容的影響。企業維基包括更嚴格的安全和訪問控制。</td>
+                    </tr>
+                    <tr>
+                        <td>RSS 訂閱 (RSS Feed)</td>
+                        <td>訂閱服務，用於通過訂閱閱讀器傳送所選網站的新內容。以可擴展標記語言 (XML) 格式分發Web內容的快速簡便方法。</td>
+                    </tr>
+                    <tr>
+                        <td>播客 (Podcasting)</td>
+                        <td>發佈在Web上供用戶下載到其移動設備（例如iPhone、iPod甚至計算機）的電子音頻文件（例如MP3文件）。具有特定的URL並使用XML項目標籤定義。通常由"聚合器"收集，例如iTunes。用戶可以訂閱各種播客。當有新播客可用時，用戶可以"同步"新播客與他們的移動設備。</td>
+                    </tr>
+                </table>
+            </div>
+            
+            <div class="section">
+                <h3>6. 新興技術 (物聯網/萬物互聯)</h3>
+                
+                <div class="definition">
+                    <p><span class="key-term">智能家居 (Smart Home)</span> - 自動化傳統上由人類處理的任務。可能節省能源，提高安全性和便利性。設備包括：智能助手（Amazon Echo、Google Assistant）、智能恆溫器和照明、視頻門鈴和智能攝像頭。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">物聯網 (IoT)</span> - 促進零售行業的自動化庫存系統、家庭家庭中的自動化和可編程設備、道路和橋樑系統。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">萬物互聯 (IoE)</span> - 基於Web的發展，其中人員、流程、數據和事物通過互聯網使用以下方式互連：RFID設備、條形碼、無線系統、QR碼。</p>
+                </div>
+            </div>
+        </div>
+        
+        <div id="chapter11" class="chapter">
+            <h2>Chapter 11: 企業系統</h2>
+            
+            <div class="section">
+                <h3>1. 供應鏈管理 (SCM)</h3>
+                
+                <div class="definition">
+                    <p><span class="key-term">供應鏈管理 (SCM)</span> - 與供應鏈中的供應商和其他合作夥伴合作以改進交付產品和服務的程序的過程。協調：採購材料、將材料轉化為中間和最終產品或服務、向客戶分發最終產品或服務。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">產品/信息/資金流 (Product/Information/Finances Flow)</span> - 在製造公司中，SCM系統中的信息在以下領域之間流動：產品流（管理從供應商到客戶的貨物移動）、信息流（監督訂單傳輸和交付狀態更新）、資金流（處理信用條款、付款計劃等）。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">關鍵決策 (Key Decisions)</span> - 供應鏈管理中的四個關鍵決策：位置（應將製造設施放置在何處）、庫存（何時應下訂單/應訂購多少）、生產（應生產什麼/多少）、運輸。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">電子數據交換 (EDI)</span> - 使業務合作夥伴能夠發送和接收有關業務交易的信息。提高供應鏈流程的效率和有效性。加快準確信息的傳遞。降低傳輸文檔的成本。具有平台獨立且易於使用的優勢。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">第三方交易所 (Third-Party Exchange)</span> - 為買家和賣家提供一個平台，以便在線更有效地互動和交易。好處：提高供應鏈的效率和有效性，為賣家和買家提供建立新貿易合作夥伴關係的機會，提供所有參與者都可以訪問的價格、可用性和庫存水平的單一平台。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">電子分銷商 (E-Distributor)</span> - 由第三方擁有和運營的市場，提供產品的電子目錄。維護、修理和操作 (MRO) 服務包括來自不同供應商的服務。電子分銷商將它們協調成一個包供客戶使用。以較低價格快速交付各種產品和服務。減少搜索商品的時間和費用。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">反向拍賣 (Reverse Auctions)</span> - 邀請賣家提交產品和服務的投標（即有一個買家和許多賣家）。買家可以選擇以最低價格提供服務或產品的賣家。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">QR碼 (QR Code)</span> - 矩陣條形碼，黑色模塊排列在白色背景上的正方形圖案中。作為營銷工具很受歡迎。高存儲容量，小打印尺寸，防塵防污，可從任何方向讀取，與日文字符集兼容。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">4D打印 (4D Printing)</span> - 基於3D打印。能夠提示打印的對象響應外部因素而改變。可以根據溫度、光和其他刺激改變形狀和結構。能夠自組裝和重塑自身。在航空航天、國防、醫療、汽車和消費品中很受歡迎。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">無人機 (Drones)</span> - 專為飛行和執行某些自動化任務而設計的專用機器人。有各種形狀和尺寸。幾個SCM用途：在倉儲中計數、攜帶和交付庫存，雜貨、服裝、藥物的最後一英里交付，在農業中監督動物和處理作物，在危險環境中執行維護任務，檢查基礎設施和保險索賠。</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3>2. 客戶關係管理 (CRM)</h3>
+                
+                <div class="definition">
+                    <p><span class="key-term">客戶關係管理 (CRM)</span> - 由公司用於跟踪和組織與客戶聯繫的過程組成。主要目標：改進提供給客戶的服務，使用客戶聯繫信息進行有針對性的營銷。CRM系統中的營銷策略專注於與客戶的長期關係而不是交易。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">內部部署 CRM (On-Premise CRM)</span> - 適用於擁有已建立IT基礎設施的組織。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">基於Web的 CRM (Web-Based CRM)</span> - 支付使用CRM軟件作為服務。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">調查管理 (Survey Management)</span> - 自動化電子調查、關於客戶偏好的信息問卷。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">銷售自動化 (Sales Automation)</span> - 協助處理訂單、跟踪客戶互動、分析銷售預測和績效。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">自動化客戶服務 (Automated Customer Service)</span> - 管理呼叫中心和幫助台，並回答客戶的查詢等。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">協作過濾 (Collaborative Filtering)</span> - 使用來自多個業務合作夥伴和數據源的輸入搜索特定信息或模式。根據共同興趣識別人群，並根據群組成員購買的內容推薦產品或服務。</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3>3. 知識管理 (KM)</h3>
+                
+                <div class="definition">
+                    <p><span class="key-term">知識管理 (KM)</span> - 通過識別、存儲和傳播"知識"（關於如何執行任務的事實）來改進CRM系統（和許多其他系統）。知識可以是：顯性知識（正式、書面程序）、隱性知識（個人或非正式知識）。知識是一種資產，應在整個組織中共享以生成商業智能並在市場中保持競爭優勢。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">知識庫 (Knowledge Repository)</span> - 存儲從專家那裡捕獲的知識。創建供員工在需要時參考。例如創建典型客戶投訴和解決方案的知識庫。通過提供獎勵激勵員工分享知識。</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3>4. 企業資源規劃 (ERP)</h3>
+                
+                <div class="definition">
+                    <p><span class="key-term">企業資源規劃 (ERP)</span> - 一個集成系統，收集和處理數據，管理並協調整個組織的資源、信息和功能。許多組件，包括：硬件、軟件、程序和來自所有功能領域的輸入。主要使用統一數據庫存儲組織中各種功能的數據。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">ERP模塊 (ERP Modules)</span> - ERP系統可作為模塊使用。組織可以僅購買所需的組件，並在需要時添加其他組件。為組織降低成本。</p>
+                </div>
+                
+                <div class="definition">
+                    <p><span class="key-term">統一數據庫 (Unified Database)</span> - 收集和分析其他功能所需的相關內部和外部數據和信息。</p>
+                </div>
+            </div>
+        </div>
+        
+        <div id="practice" class="practice-section">
+            <h2>練習題</h2>
+            
+            <div class="section">
+                <h3>Section A: 短問題 (37%, 13% x 1 和 12% x 2)</h3>
+                
+                <div class="question">
+                    <p><strong>情境:</strong> 一家零售公司正在分析其銷售數據，以了解按產品類別的績效和整體季度績效。解釋使用的數據類型以及它們在此情境中的應用方式。</p>
+                    <p><strong>概念:</strong> 非匯總數據和匯總數據</p>
+                </div>
+                
+                <div class="question">
+                    <p><strong>情境:</strong> 一家製造公司希望通過與供應商和分銷商協調來改進其供應鏈。識別SCM中的關鍵流程並解釋它們如何幫助協調。</p>
+                    <p><strong>概念:</strong> SCM中的產品流、信息流、資金流</p>
+                </div>
+                
+                <div class="question">
+                    <p><strong>情境:</strong> 一家公司正在開發一個允許用戶添加和修改內容的網站。解釋使用的技術及其優點和缺點。</p>
+                    <p><strong>概念:</strong> 維基</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3>Section B: 分析問題 (15%, 5% x 3)</h3>
+                
+                <div class="question">
+                    <p><strong>挑戰:</strong> 一家公司在競爭激烈的市場中面臨高買家力量。使用波特的五力模型分析情況並提出降低買家力量的策略。</p>
+                </div>
+                
+                <div class="question">
+                    <p><strong>挑戰:</strong> 一家企業希望提高客戶保留率和目標營銷。推薦一個CRM系統並解釋它如何提供幫助。</p>
+                </div>
+                
+                <div class="question">
+                    <p><strong>挑戰:</strong> 一個組織在與業務合作夥伴連接時需要保護其網絡安全。解釋如何使用帶有DMZ的外部網安全地實現這一點。</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3>Section C: 多選題 (48%, 2% x 24)</h3>
+                
+                <div class="question">
+                    <p>1. 除了硬件、軟件和人力元素外，信息系統還包括 ______、數據、______ 和過程。</p>
+                    <p>A. 知識、智能</p>
+                    <p>B. 信息、數據庫</p>
+                    <p>C. 公司、信息</p>
+                    <p>D. 數據庫、知識</p>
+                </div>
+                
+                <div class="question">
+                    <p>2. 誰負責管理隱私法律和政策的風險和業務影響？</p>
+                    <p>A. 首席隱私官</p>
+                    <p>B. 首席執行官</p>
+                    <p>C. 首席技術官</p>
+                    <p>D. 首席信息官</p>
+                </div>
+                
+                <div class="question">
+                    <p>3. 以下哪項是信息技術未來的預測？</p>
+                    <p>A. 用戶的計算機素養將下降</p>
+                    <p>B. 網絡技術將停滯不前</p>
+                    <p>C. 人工智能將擴展</p>
+                    <p>D. 硬件和軟件成本將上升</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>SEHH1007 信息技術筆記 - 基於 Chapter 1, 7 & 11 內容整理</p>
+            <p>最後更新: 2025年</p>
+        </footer>
+    </div>
+</body>
+</html>
